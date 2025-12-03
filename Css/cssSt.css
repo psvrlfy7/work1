@@ -1,6 +1,8 @@
 body{
     background-color: lightblue;
     color: black;
+    margin: 0;
+    padding: 0;
 }
 body.page1 {
     text-align: center;
@@ -26,4 +28,5 @@ body.page1 div.page1Part2 {
 }
 body.page1 {
     color: slateblue;
+    height: 100vh;
 }
